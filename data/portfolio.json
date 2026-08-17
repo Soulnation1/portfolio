@@ -5,13 +5,13 @@
     "positionHighlight": "Frontend",
     "headline": "I build scalable web applications with clean code and great user experience. Passionate about turning ideas into products that make a difference.",
     "greeting": "Hello there, I'm",
-    "aboutMeHeader": "A problem solver who loves building.",
-    "aboutMeContent": "I'm a passionate full-stack developer with a love for creating elegant solutions to complex problems. With expertise in modern web technologies, I focus on writing clean, maintainable code that scales.\n\nWhen I'm not coding, you'll find me exploring new technologies, contributing to open source, or sharing knowledge with the developer community.",
+    "aboutMeHeader": "A problem solver passionate about building for the web.",
+    "aboutMeContent": "I'm a dedicated Frontend Developer passionate about building high-performance, accessible, and visually intuitive web applications with modern tools like React, Next.js, and TypeScript. I place strong emphasis on clean code, responsive design, and user experience.\n\nWhile my main focus and primary expertise is in frontend engineering, I am actively building myself into a well-rounded full-stack developer—working with Node.js, databases, REST APIs, and server architecture. I am also looking into mobile development to create seamless cross-platform applications.",
     "cvFileUrl": "/cv/ogundare-oluwaseun-ayodeji.pdf",
     "profileImage": "/images/official_pics.jpeg",
     "social": {
       "github": "https://github.com/Soulnation1",
-      "linkedin": "www.linkedin.com/in/ogundare-ayodeji101",
+      "linkedin": "https://www.linkedin.com/in/ogundare-ayodeji101/",
       "twitter": "https://twitter.com",
       "email": "ogundareoluwaseunayodeji@gmail.com"
     },
@@ -68,6 +68,11 @@
       "id": "52ca6cce-3925-4d32-bac4-87900845d58e",
       "name": "javascript",
       "icon": "/images/tech/default.svg"
+    },
+    {
+      "id": "jest-tech-id",
+      "name": "Jest",
+      "icon": "/images/tech/jest.svg"
     }
   ],
   "stats": [
@@ -107,6 +112,35 @@
       ],
       "demoUrl": "https://swing.betelic.com/",
       "githubUrl": "https://github.com/Soulnation1"
+    },
+    {
+      "id": "tailorit",
+      "title": "Tailorit",
+      "description": "Tailorit is a multi-tenant, customizable tailoring business management platform. It gives tailoring workshops their own branded workspace to manage customers, measurements, orders, invoicing, and payments — from first request to final delivery.",
+      "image": "/images/projects/tailorit.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Multi-tenant",
+        "SaaS",
+        "Business Platform"
+      ],
+      "demoUrl": "https://tailorit.vercel.app/",
+      "githubUrl": "https://github.com/Soulnation1"
+    },
+    {
+      "id": "koret-tags",
+      "title": "Koret Tags",
+      "description": "Koret Tags is a smart digital business card and contactless networking platform. It enables professionals and businesses to create, customize, and share dynamic digital profiles, schedule meetings, and exchange contact information via QR codes and NFC tags.",
+      "image": "/images/projects/korettags.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "NFC / Digital Cards",
+        "SaaS"
+      ],
+      "demoUrl": "",
+      "githubUrl": ""
     }
   ],
   "skills": [
@@ -116,10 +150,38 @@
         "React",
         "Next.js",
         "TypeScript",
-        "Tailwind CSS",
-        "JavaScript"
+        "JavaScript",
+        "Tailwind CSS"
       ],
       "id": "1"
+    },
+    {
+      "category": "UI & State",
+      "items": [
+        "shadcn/ui",
+        "Radix UI",
+        "TanStack Query",
+        "Zustand",
+        "React Hook Form",
+        "Zod"
+      ],
+      "id": "ui-state-skills-id"
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Convex",
+        "REST APIs"
+      ],
+      "id": "64519c76-22ce-41cd-bd11-a1424ebffaf5"
+    },
+    {
+      "category": "Testing",
+      "items": [
+        "Jest"
+      ],
+      "id": "testing-skills-id"
     },
     {
       "category": "Tools",
@@ -127,18 +189,32 @@
         "Git",
         "GitHub",
         "VS Code",
-        "Figma"
+        "Figma",
+        "Nx",
+        "ESLint",
+        "Biome"
       ],
       "id": "4"
-    },
-    {
-      "category": "BACKEND",
-      "items": [
-        "Convex",
-        "REST APIs"
-      ],
-      "id": "64519c76-22ce-41cd-bd11-a1424ebffaf5"
     }
   ],
-  "experience": []
+  "experience": [
+    {
+      "id": "betelic",
+      "period": "Betelic",
+      "title": "Frontend & Full-Stack Developer",
+      "description": "Engineered the frontend and contributed to full-stack features for Swing, a modern real-time team workspace platform enabling instant messaging, task management, and team collaboration."
+    },
+    {
+      "id": "regados-dev",
+      "period": "Regados Dev",
+      "title": "Frontend & Full-Stack Developer",
+      "description": "Developed the frontend and full-stack capabilities for Tailorit, a multi-tenant business management platform for tailoring workshops featuring custom branding, order tracking, invoicing, and customer messaging."
+    },
+    {
+      "id": "koret-tags",
+      "period": "Koret Tags",
+      "title": "Frontend Developer",
+      "description": "Built the frontend application for Koret Tags, a smart digital business card and contactless networking platform enabling digital profile creation, NFC sharing, and instant meeting scheduling."
+    }
+  ]
 }

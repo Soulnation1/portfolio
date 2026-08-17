@@ -60,7 +60,7 @@ export default function AboutSkillsExperience({
 
         <Reveal id="experience" delay={0.12}>
           <p className="text-xs font-semibold tracking-widest text-slate-400">EXPERIENCE</p>
-          <h2 className="mt-2 text-xl font-bold text-slate-900">My Journey</h2>
+          <h2 className="mt-2 text-xl font-bold text-slate-900">Work Experience</h2>
           <StaggerReveal className="relative mt-6 space-y-8 border-l-2 border-indigo-100 pl-6" stagger={0.1}>
             {experience.map((item) => (
               <div key={item.id} className="relative">

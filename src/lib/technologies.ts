@@ -13,6 +13,7 @@ const DEFAULT_TECH_ICONS: Record<string, string> = {
   PostgreSQL: "/images/tech/postgresql.svg",
   MongoDB: "/images/tech/mongodb.svg",
   Convex: "/images/tech/convex.svg",
+  Jest: "/images/tech/jest.svg",
 };
 
 export function defaultTechnologyIcon(name: string): string {
