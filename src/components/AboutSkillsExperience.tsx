@@ -20,8 +20,12 @@ export default function AboutSkillsExperience({
     <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <div className="grid gap-12 lg:grid-cols-3">
         <Reveal id="about" variant="clip">
-          <p className="text-xs font-semibold tracking-widest text-slate-400">ABOUT ME</p>
-          <h2 className="mt-2 text-xl font-bold text-slate-900">{profile.aboutMeHeader}</h2>
+          <p className="text-xs font-semibold tracking-widest text-slate-400">
+            ABOUT ME
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-slate-900">
+            {profile.aboutMeHeader}
+          </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-slate-600">
             {paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
@@ -37,12 +41,18 @@ export default function AboutSkillsExperience({
         </Reveal>
 
         <Reveal id="skills" delay={0.08}>
-          <p className="text-xs font-semibold tracking-widest text-slate-400">SKILLS</p>
-          <h2 className="mt-2 text-xl font-bold text-slate-900">My Tech Stack</h2>
+          <p className="text-xs font-semibold tracking-widest text-slate-400">
+            SKILLS
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-slate-900">
+            My Tech Stack
+          </h2>
           <StaggerReveal className="mt-6 space-y-5" stagger={0.08}>
             {skills.map((skill) => (
               <div key={skill.id}>
-                <p className="text-sm font-semibold text-slate-900">{skill.category}</p>
+                <p className="text-sm font-semibold text-slate-900">
+                  {skill.category}
+                </p>
                 <div className="mt-2 flex flex-wrap gap-2">
                   {skill.items.map((item) => (
                     <span
@@ -59,15 +69,28 @@ export default function AboutSkillsExperience({
         </Reveal>
 
         <Reveal id="experience" delay={0.12}>
-          <p className="text-xs font-semibold tracking-widest text-slate-400">EXPERIENCE</p>
-          <h2 className="mt-2 text-xl font-bold text-slate-900">Work Experience</h2>
-          <StaggerReveal className="relative mt-6 space-y-8 border-l-2 border-indigo-100 pl-6" stagger={0.1}>
+          <p className="text-xs font-semibold tracking-widest text-slate-400">
+            EXPERIENCE
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-slate-900">
+            Work Experience
+          </h2>
+          <StaggerReveal
+            className="relative mt-6 space-y-8 border-l-2 border-indigo-100 pl-6"
+            stagger={0.1}
+          >
             {experience.map((item) => (
-              <div key={item.id} className="relative">
+              <div key={item.id} className="relative ">
                 <span className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-indigo-600 ring-4 ring-white" />
-                <p className="text-xs font-semibold text-indigo-600">{item.period}</p>
-                <p className="mt-1 font-semibold text-slate-900">{item.title}</p>
-                <p className="mt-1 text-sm text-slate-600">{item.description}</p>
+                <p className="text-xs font-semibold text-indigo-600">
+                  {item.period}
+                </p>
+                <p className="mt-1 font-semibold text-slate-900">
+                  {item.title}
+                </p>
+                <p className="mt-1 text-sm text-slate-600">
+                  {item.description}
+                </p>
               </div>
             ))}
           </StaggerReveal>
