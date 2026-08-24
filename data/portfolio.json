@@ -141,6 +141,36 @@
       ],
       "demoUrl": "",
       "githubUrl": ""
+    },
+    {
+      "id": "fussy-recruitment",
+      "title": "Fussy Recruitment",
+      "description": "Fussy Recruitment is a healthcare staffing and recruitment platform operating across the UK. It connects healthcare facilities and care providers with qualified healthcare professionals, offering temporary staffing, permanent placement, and contingent workforce management.",
+      "image": "/images/projects/fussyrecruitment.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Healthcare",
+        "Staffing Platform"
+      ],
+      "demoUrl": "https://fussyrecruitment.co.uk/",
+      "githubUrl": "https://github.com/Soulnation1"
+    },
+    {
+      "id": "transglide",
+      "title": "TransGlide",
+      "description": "TransGlide is an international shipping and logistics platform specializing in UK-Nigeria freight services. It offers real-time shipment tracking, air & sea freight management, doorstep pickup and delivery, and automated customs clearance.",
+      "image": "/images/projects/transglide.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Logistics",
+        "Real-Time Tracking"
+      ],
+      "demoUrl": "https://transglide.co.uk/",
+      "githubUrl": "https://github.com/Soulnation1"
     }
   ],
   "skills": [
@@ -215,6 +245,12 @@
       "period": "Koret Tags",
       "title": "Frontend Developer",
       "description": "Built the frontend application for Koret Tags, a smart digital business card and contactless networking platform enabling digital profile creation, NFC sharing, and instant meeting scheduling."
+    },
+    {
+      "id": "picshot",
+      "period": "Picshot",
+      "title": "Frontend Developer",
+      "description": "Built pixel-perfect, responsive websites and web apps using HTML, CSS, JavaScript, and React/Next.js, translating UI/UX designs into high-performing, animation-rich, and SEO-friendly digital experiences."
     }
   ]
 }
