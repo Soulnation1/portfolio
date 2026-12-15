@@ -21,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable}`}>
-      <body className="min-h-screen bg-white text-slate-900 antialiased">
+      <body className="min-h-screen bg-stone-50 text-stone-950 antialiased">
         <SmoothScrollProvider>
           <MagneticButtons />
           {children}

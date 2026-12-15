@@ -1,97 +1,70 @@
-"use client";
+﻿"use client";
 
-import { useRef, type MouseEvent } from "react";
 import Image from "next/image";
-import Link from "next/link";
-import { useGSAP } from "@gsap/react";
-import { ArrowRight, ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { GitHubIcon } from "@/components/icons/SocialIcons";
-import Reveal, { StaggerReveal } from "@/components/animations/Reveal";
-import { gsap, prefersReducedMotion, registerGsapPlugins } from "@/lib/animations/gsap-config";
+import Reveal from "@/components/animations/Reveal";
 import type { Project } from "@/types/portfolio";
 
-function ProjectCard({ project }: { project: Project }) {
-  const cardRef = useRef<HTMLElement>(null);
-
-  useGSAP(
-    () => {
-      registerGsapPlugins();
-      const card = cardRef.current;
-      if (!card || prefersReducedMotion()) return;
-
-      const onMove = (event: globalThis.MouseEvent) => {
-        const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - 0.5;
-        const y = (event.clientY - rect.top) / rect.height - 0.5;
-
-        gsap.to(card, {
-          rotateY: x * 10,
-          rotateX: -y * 10,
-          transformPerspective: 900,
-          duration: 0.45,
-          ease: "power2.out",
-        });
-      };
-
-      const onLeave = () => {
-        gsap.to(card, {
-          rotateY: 0,
-          rotateX: 0,
-          duration: 0.6,
-          ease: "power3.out",
-        });
-      };
-
-      card.addEventListener("mousemove", onMove);
-      card.addEventListener("mouseleave", onLeave);
-
-      return () => {
-        card.removeEventListener("mousemove", onMove);
-        card.removeEventListener("mouseleave", onLeave);
-      };
-    },
-    { scope: cardRef },
-  );
+function BrowserFrame({ project }: { project: Project }) {
+  const host = project.demoUrl ? new URL(project.demoUrl).host : project.title.toLowerCase();
 
   return (
-    <article
-      ref={cardRef}
-      className="group overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition-shadow hover:shadow-md [transform-style:preserve-3d]"
-    >
-      <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
+    <div className="group overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_30px_60px_-25px_rgba(0,0,0,0.25)] transition duration-500 hover:-translate-y-1 hover:shadow-[0_40px_70px_-25px_rgba(79,70,229,0.35)]">
+      <div className="flex h-9 items-center gap-1.5 border-b border-stone-200 bg-stone-100 px-3.5">
+        <span className="h-2.5 w-2.5 rounded-full bg-stone-300" />
+        <span className="h-2.5 w-2.5 rounded-full bg-stone-300" />
+        <span className="h-2.5 w-2.5 rounded-full bg-stone-300" />
+        <span className="ml-3 truncate rounded-md bg-white px-3 py-0.5 text-[11px] text-stone-500">
+          {host}
+        </span>
+      </div>
+      <div className="relative aspect-[16/10] overflow-hidden bg-stone-100">
         <Image
           src={project.image}
-          alt={project.title}
+          alt={`${project.title} screenshot`}
           fill
-          className="object-cover transition duration-500 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, 33vw"
+          className="object-cover object-top transition duration-700 group-hover:scale-[1.03]"
+          sizes="(max-width: 1024px) 100vw, 620px"
         />
       </div>
-      <div className="p-5">
-        <h3 className="font-bold text-slate-900">{project.title}</h3>
-        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">
-          {project.description}
-        </p>
-        <div className="mt-3 flex flex-wrap gap-2">
+    </div>
+  );
+}
+
+function CaseStudy({ project, index }: { project: Project; index: number }) {
+  const reversed = index % 2 === 1;
+
+  return (
+    <Reveal className="grid items-center gap-8 lg:grid-cols-[1fr_1.25fr] lg:gap-14">
+      <div className={reversed ? "lg:order-2" : ""}>
+        <span className="text-sm font-bold text-stone-400">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        <h3 className="mt-2 text-3xl font-bold tracking-tight text-stone-950 sm:text-4xl">
+          {project.title}
+        </h3>
+        <p className="mt-4 text-base leading-relaxed text-stone-600">{project.description}</p>
+        <div className="mt-5 flex flex-wrap gap-2">
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600"
+              className="rounded-full border border-stone-200 bg-stone-100 px-3 py-1 text-xs font-medium text-stone-700"
             >
               {tag}
             </span>
           ))}
         </div>
-        <div className="mt-4 flex items-center gap-4 border-t border-slate-100 pt-4">
+        <div className="mt-6 flex items-center gap-5">
           {project.demoUrl && (
             <a
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-700"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:text-indigo-700"
             >
-              Live Demo
-              <ExternalLink className="h-3 w-3" />
+              Visit live site
+              <ArrowUpRight className="h-4 w-4" />
             </a>
           )}
           {project.githubUrl && (
@@ -99,40 +72,43 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 hover:text-slate-900"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-stone-600 hover:text-stone-950"
             >
+              <GitHubIcon className="h-4 w-4" />
               GitHub
-              <GitHubIcon className="h-3 w-3" />
             </a>
           )}
         </div>
       </div>
-    </article>
+
+      <div className={reversed ? "lg:order-1" : ""}>
+        {project.demoUrl ? (
+          <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title}`}>
+            <BrowserFrame project={project} />
+          </a>
+        ) : (
+          <BrowserFrame project={project} />
+        )}
+      </div>
+    </Reveal>
   );
 }
 
 export default function Projects({ projects }: { projects: Project[] }) {
   return (
-    <section id="projects" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <Reveal className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" variant="clip">
-        <div>
-          <p className="text-sm font-semibold text-indigo-600">FEATURED PROJECTS</p>
-          <h2 className="mt-1 text-3xl font-bold text-slate-900 sm:text-4xl">Things I&apos;ve Built</h2>
-        </div>
-        <Link
-          href="#projects"
-          className="inline-flex items-center gap-1 text-sm font-medium text-indigo-600 hover:text-indigo-700"
-        >
-          View all projects
-          <ArrowRight className="h-4 w-4" />
-        </Link>
+    <section id="projects" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-28">
+      <Reveal variant="clip">
+        <p className="text-xs font-bold uppercase tracking-[0.14em] text-indigo-600">Selected work</p>
+        <h2 className="mt-2 text-4xl font-bold tracking-tight text-stone-950 sm:text-5xl">
+          Case studies
+        </h2>
       </Reveal>
 
-      <StaggerReveal className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+      <div className="mt-14 space-y-20 sm:space-y-28">
+        {projects.map((project, index) => (
+          <CaseStudy key={project.id} project={project} index={index} />
         ))}
-      </StaggerReveal>
+      </div>
     </section>
   );
 }

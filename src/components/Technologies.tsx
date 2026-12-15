@@ -1,46 +1,25 @@
-import Image from "next/image";
-import Reveal from "@/components/animations/Reveal";
+﻿import Image from "next/image";
 import { resolveTechnologyIcon } from "@/lib/technologies";
 import type { Technology } from "@/types/portfolio";
-
-function TechnologyItem({ technology }: { technology: Technology }) {
-  const icon = resolveTechnologyIcon(technology);
-
-  return (
-    <div className="flex shrink-0 items-center gap-3 rounded-xl bg-white px-4 py-2.5 shadow-sm ring-1 ring-slate-100">
-      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-50">
-        <Image
-          src={icon}
-          alt=""
-          width={22}
-          height={22}
-          className="h-5 w-5 object-contain"
-        />
-      </div>
-      <span className="whitespace-nowrap text-sm font-semibold text-slate-700">
-        {technology.name}
-      </span>
-    </div>
-  );
-}
 
 export default function Technologies({ technologies }: { technologies: Technology[] }) {
   const items = [...technologies, ...technologies];
 
   return (
-    <Reveal className="border-y border-slate-100 bg-slate-50/50 py-8">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="mb-6 text-center text-xs font-semibold tracking-widest text-slate-400">
-          TECHNOLOGIES I WORK WITH
-        </p>
-        <div className="overflow-hidden">
-          <div className="animate-marquee flex w-max items-center gap-6">
-            {items.map((technology, index) => (
-              <TechnologyItem key={`${technology.id}-${index}`} technology={technology} />
-            ))}
+    <div className="relative mt-20 overflow-hidden py-2 [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)]">
+      <div className="animate-marquee flex w-max items-center gap-3">
+        {items.map((technology, index) => (
+          <div
+            key={`${technology.id}-${index}`}
+            className="flex shrink-0 items-center gap-2.5 rounded-full border border-stone-200 bg-white py-2 pl-2 pr-4"
+          >
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-stone-100">
+              <Image src={resolveTechnologyIcon(technology)} alt="" width={16} height={16} className="h-4 w-4 object-contain" />
+            </span>
+            <span className="whitespace-nowrap text-sm font-medium text-stone-700">{technology.name}</span>
           </div>
-        </div>
+        ))}
       </div>
-    </Reveal>
+    </div>
   );
 }

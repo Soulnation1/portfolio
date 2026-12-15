@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, type MouseEvent } from "react";
 import Link from "next/link";
@@ -7,18 +7,20 @@ import { useAnchorClick } from "@/components/animations/SmoothScrollProvider";
 import type { Profile } from "@/types/portfolio";
 
 const navLinks = [
-  { href: "#home", label: "Home" },
+  { href: "#projects", label: "Work" },
   { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
+  { href: "#skills", label: "Stack" },
   { href: "#contact", label: "Contact" },
 ];
 
+function shortName(name: string) {
+  return name.split(" ").slice(0, 2).join(" ");
+}
+
 export default function Header({ profile }: { profile: Profile }) {
   const [open, setOpen] = useState(false);
-  const handleAnchorClick = useAnchorClick(-72);
-  const initial = profile.name.charAt(0);
+  const handleAnchorClick = useAnchorClick(-96);
 
   const onNavClick = (href: string) => (event: MouseEvent<HTMLAnchorElement>) => {
     setOpen(false);
@@ -26,59 +28,58 @@ export default function Header({ profile }: { profile: Profile }) {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+    <header className="pointer-events-none fixed inset-x-0 top-4 z-50 px-4">
+      <div className="pointer-events-auto mx-auto flex max-w-fit items-center gap-2 rounded-full border border-stone-200/80 bg-white/80 p-1.5 pl-5 shadow-[0_8px_30px_-12px_rgba(12,10,9,0.18)] backdrop-blur-md">
         <Link
           href="#home"
           onClick={onNavClick("#home")}
-          className="flex items-center gap-1 text-4xl font-bold text-slate-900"
+          className="mr-2 whitespace-nowrap text-sm font-bold tracking-tight text-stone-950"
         >
-          {initial}
-          <span className="text-indigo-600">.</span>
+          {shortName(profile.name)}
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={onNavClick(link.href)}
-              className="text-sm font-medium text-slate-600 transition hover:text-indigo-600"
+              className="rounded-full px-3.5 py-2 text-sm text-stone-600 transition hover:bg-stone-100 hover:text-stone-950"
             >
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <a
-            href={profile.cvFileUrl}
-            download
-            className="hidden items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-slate-800 sm:inline-flex"
-          >
-            <Download className="h-4 w-4" />
-            Download Resume
-          </a>
-          <button
-            type="button"
-            className="rounded-lg p-2 text-slate-600 md:hidden"
-            onClick={() => setOpen(!open)}
-            aria-label="Toggle menu"
-          >
-            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
-        </div>
+        <a
+          href={profile.cvFileUrl}
+          download
+          className="hidden items-center gap-2 rounded-full bg-stone-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-stone-800 sm:inline-flex"
+        >
+          <Download className="h-4 w-4" />
+          Download CV
+        </a>
+
+        <button
+          type="button"
+          className="rounded-full p-2 text-stone-700 hover:bg-stone-100 md:hidden"
+          onClick={() => setOpen(!open)}
+          aria-label="Toggle menu"
+          aria-expanded={open}
+        >
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </div>
 
       {open && (
-        <div className="border-t border-slate-100 px-4 py-4 md:hidden">
-          <nav className="flex flex-col gap-3">
+        <div className="pointer-events-auto mx-auto mt-2 max-w-sm rounded-3xl border border-stone-200 bg-white/95 p-3 shadow-xl backdrop-blur-md md:hidden">
+          <nav className="flex flex-col">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={onNavClick(link.href)}
-                className="text-sm font-medium text-slate-600"
+                className="rounded-2xl px-4 py-3 text-sm font-medium text-stone-700 hover:bg-stone-100"
               >
                 {link.label}
               </Link>
@@ -86,10 +87,10 @@ export default function Header({ profile }: { profile: Profile }) {
             <a
               href={profile.cvFileUrl}
               download
-              className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white"
+              className="mt-2 inline-flex items-center justify-center gap-2 rounded-2xl bg-stone-950 px-4 py-3 text-sm font-semibold text-white"
             >
               <Download className="h-4 w-4" />
-              Download Resume
+              Download CV
             </a>
           </nav>
         </div>

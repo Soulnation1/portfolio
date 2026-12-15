@@ -1,9 +1,10 @@
-import { getPortfolioData } from "@/lib/data";
+﻿import { getPortfolioData } from "@/lib/data";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import Technologies from "@/components/Technologies";
+import WorkedWith from "@/components/WorkedWith";
 import Projects from "@/components/Projects";
 import Stats from "@/components/Stats";
+import Technologies from "@/components/Technologies";
 import AboutSkillsExperience from "@/components/AboutSkillsExperience";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
@@ -18,9 +19,10 @@ export default async function Home() {
       <Header profile={data.profile} />
       <main>
         <Hero profile={data.profile} />
-        <Technologies technologies={data.technologies} />
+        <WorkedWith experience={data.experience} />
         <Projects projects={data.projects} />
         <Stats stats={data.stats} />
+        <Technologies technologies={data.technologies} />
         <AboutSkillsExperience
           profile={data.profile}
           skills={data.skills}
@@ -28,8 +30,7 @@ export default async function Home() {
         />
         <CTA profile={data.profile} />
       </main>
-      <div className="flex items-center justify-center">
-        <Footer name={data.profile.name} />
-      </div>    </>
+      <Footer name={data.profile.name} />
+    </>
   );
 }

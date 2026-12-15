@@ -1,62 +1,59 @@
-"use client";
+﻿"use client";
 
-import Link from "next/link";
-import { Mail, Send } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons/SocialIcons";
 import Reveal from "@/components/animations/Reveal";
+import { mailtoHref } from "@/lib/links";
 import type { Profile } from "@/types/portfolio";
 
 export default function CTA({ profile }: { profile: Profile }) {
-  return (
-    <section id="contact" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-      <Reveal variant="fade-up" y={64}>
-        <div className="rounded-3xl bg-indigo-50 px-6 py-12 sm:px-12">
-          <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex items-start gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-100">
-                <Send className="h-6 w-6 text-indigo-600" />
-              </div>
-              <div>
-                <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-                  Connect and Let&apos;s build something amazing together
-                </h2>
-                <p className="mt-2 max-w-md text-slate-600">
-                  Have a project in mind or want to collaborate? I&apos;d love to hear from you.
-                </p>
-              </div>
-            </div>
+  const email = profile.social.email.replace(/^mailto:/, "");
 
-            <div className="flex flex-col items-start gap-4 lg:items-end">
-              <Link
-                href={profile.social.email}
-                className="magnetic-btn inline-flex items-center gap-2 rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+  return (
+    <section id="contact" className="mx-auto max-w-6xl scroll-mt-28 px-5 py-24 sm:px-8">
+      <Reveal variant="fade-up" y={64}>
+        <div className="relative overflow-hidden rounded-[32px] bg-stone-950 px-6 py-14 text-white sm:px-14 sm:py-20">
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_80%_at_100%_0%,rgba(99,102,241,0.35),transparent),radial-gradient(ellipse_40%_60%_at_0%_100%,rgba(16,185,129,0.25),transparent)]"
+          />
+          <div className="relative">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-400">Contact</p>
+            <h2 className="mt-3 max-w-3xl text-4xl font-bold tracking-[-0.035em] sm:text-6xl">
+              Have a product to build? Let&apos;s talk.
+            </h2>
+            <p className="mt-5 max-w-xl text-lg text-stone-400">
+              I&apos;m open to full-time roles, contracts and freelance projects across web, backend and mobile.
+            </p>
+
+            <div className="mt-10 flex flex-wrap items-center gap-3">
+              <a
+                href={mailtoHref(profile.social.email)}
+                className="magnetic-btn inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-stone-950 transition hover:bg-stone-200"
               >
-                Get In Touch
-              </Link>
-              <div className="flex flex-wrap items-center gap-4 text-sm text-slate-600">
-                <a href={profile.social.email} className="inline-flex items-center gap-1 hover:text-indigo-600">
-                  <Mail className="h-4 w-4" />
-                  Email Me
-                </a>
-                <a
-                  href={profile.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 hover:text-indigo-600"
-                >
-                  <LinkedInIcon className="h-4 w-4" />
-                  LinkedIn
-                </a>
-                <a
-                  href={profile.social.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 hover:text-indigo-600"
-                >
-                  <GitHubIcon className="h-4 w-4" />
-                  GitHub
-                </a>
-              </div>
+                <Mail className="h-4 w-4" />
+                {email}
+              </a>
+              <a
+                href={profile.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10"
+              >
+                <LinkedInIcon className="h-4 w-4" />
+                LinkedIn
+                <ArrowUpRight className="h-4 w-4 text-stone-400" />
+              </a>
+              <a
+                href={profile.social.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10"
+              >
+                <GitHubIcon className="h-4 w-4" />
+                GitHub
+                <ArrowUpRight className="h-4 w-4 text-stone-400" />
+              </a>
             </div>
           </div>
         </div>
