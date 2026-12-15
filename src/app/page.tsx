@@ -1,4 +1,4 @@
-﻿import { getPortfolioData } from "@/lib/data";
+import { getPortfolioData } from "@/lib/data";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import WorkedWith from "@/components/WorkedWith";
@@ -21,7 +21,7 @@ export default async function Home() {
         <Hero profile={data.profile} />
         <WorkedWith experience={data.experience} />
         <Projects projects={data.projects} />
-        <Stats stats={data.stats} />
+        <Stats stats={data.stats} coreSkills={data.profile.coreSkills} />
         <Technologies technologies={data.technologies} />
         <AboutSkillsExperience
           profile={data.profile}

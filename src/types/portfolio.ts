@@ -37,6 +37,7 @@ export interface Profile {
   profileImage: string;
   social: SocialLinks;
   heroBadges: HeroBadge[];
+  coreSkills?: string[];
 }
 
 export interface Project {

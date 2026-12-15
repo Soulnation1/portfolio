@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { ArrowUpRight, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons/SocialIcons";
@@ -29,16 +29,17 @@ export default function CTA({ profile }: { profile: Profile }) {
             <div className="mt-10 flex flex-wrap items-center gap-3">
               <a
                 href={mailtoHref(profile.social.email)}
-                className="magnetic-btn inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-stone-950 transition hover:bg-stone-200"
+                className="magnetic-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-stone-950 transition hover:bg-stone-200 sm:w-auto"
               >
-                <Mail className="h-4 w-4" />
-                {email}
+                <Mail className="h-4 w-4 shrink-0" />
+                <span className="sm:hidden">Email me</span>
+                <span className="hidden sm:inline">{email}</span>
               </a>
               <a
                 href={profile.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10 sm:flex-none"
               >
                 <LinkedInIcon className="h-4 w-4" />
                 LinkedIn
@@ -48,13 +49,14 @@ export default function CTA({ profile }: { profile: Profile }) {
                 href={profile.social.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3.5 text-sm font-semibold transition hover:bg-white/10 sm:flex-none"
               >
                 <GitHubIcon className="h-4 w-4" />
                 GitHub
                 <ArrowUpRight className="h-4 w-4 text-stone-400" />
               </a>
             </div>
+            <p className="mt-4 break-all text-sm text-stone-400 sm:hidden">{email}</p>
           </div>
         </div>
       </Reveal>
