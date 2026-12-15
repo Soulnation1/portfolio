@@ -18,7 +18,7 @@ export default function CTA({ profile }: { profile: Profile }) {
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-                  Let&apos;s build something amazing together
+                  Connect and Let&apos;s build something amazing together
                 </h2>
                 <p className="mt-2 max-w-md text-slate-600">
                   Have a project in mind or want to collaborate? I&apos;d love to hear from you.

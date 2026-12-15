@@ -1,12 +1,12 @@
 {
   "profile": {
-    "name": "Ogundare Ayodeji O.",
-    "position": "Frontend Developer",
-    "positionHighlight": "Frontend",
-    "headline": "I build scalable web applications with clean code and great user experience. Passionate about turning ideas into products that make a difference.",
+    "name": "Ogundare Ayodeji Oluwaseun",
+    "position": "Software Engineer",
+    "positionHighlight": "Software",
+    "headline": "Frontend, backend and mobile. I design, build and ship reliable web and mobile products with TypeScript, React, Next.js, React Native and Node.js.",
     "greeting": "Hello there, I'm",
-    "aboutMeHeader": "A problem solver passionate about building for the web.",
-    "aboutMeContent": "I'm a dedicated Frontend Developer passionate about building high-performance, accessible, and visually intuitive web applications with modern tools like React, Next.js, and TypeScript. I place strong emphasis on clean code, responsive design, and user experience.\n\nWhile my main focus and primary expertise is in frontend engineering, I am actively building myself into a well-rounded full-stack developer—working with Node.js, databases, REST APIs, and server architecture. I am also looking into mobile development to create seamless cross-platform applications.",
+    "aboutMeHeader": "A software engineer across frontend, backend and mobile.",
+    "aboutMeContent": "I'm a Software Engineer with 4+ years of experience building and shipping web applications, with hands-on work across frontend, backend and mobile. I'm strong in TypeScript and JavaScript, React, Next.js and React Native, with practical backend experience in Node.js, Express, PostgreSQL and Prisma.\n\nI design REST APIs, implement authentication and authorization, integrate third-party services, and take applications from implementation through testing and deployment. I focus on maintainable architecture, reliable behaviour and responsive user experiences.\n\nI single-handedly built SubWatch (mobile app, frontend and backend) and Tailorit (frontend and backend) under my independent practice, Betelic Devs.",
     "cvFileUrl": "/cv/ogundare-oluwaseun-ayodeji.pdf",
     "profileImage": "/images/official_pics.jpeg",
     "social": {
@@ -17,17 +17,17 @@
     },
     "heroBadges": [
       {
-        "text": "3+ Years Building & Innovating",
+        "text": "4+ Years Building & Shipping",
         "icon": "none",
         "position": "top-left"
       },
       {
-        "text": "Passionate about building products people love",
+        "text": "Web, Backend & Mobile Products",
         "icon": "rocket",
         "position": "middle-right"
       },
       {
-        "text": "Clean Code: Scalable, Maintainable, Efficient",
+        "text": "Maintainable, Reliable, Responsive",
         "icon": "code",
         "position": "bottom-left"
       }
@@ -60,13 +60,23 @@
       "icon": "/images/tech/tailwindcss.svg"
     },
     {
-      "id": "8",
-      "name": "Convex",
-      "icon": "/images/tech/convex.svg"
+      "id": "52ca6cce-3925-4d32-bac4-87900845d58e",
+      "name": "JavaScript",
+      "icon": "/images/tech/default.svg"
     },
     {
-      "id": "52ca6cce-3925-4d32-bac4-87900845d58e",
-      "name": "javascript",
+      "id": "react-native-tech-id",
+      "name": "React Native",
+      "icon": "/images/tech/react.svg"
+    },
+    {
+      "id": "postgresql-tech-id",
+      "name": "PostgreSQL",
+      "icon": "/images/tech/postgresql.svg"
+    },
+    {
+      "id": "prisma-tech-id",
+      "name": "Prisma",
       "icon": "/images/tech/default.svg"
     },
     {
@@ -77,104 +87,122 @@
   ],
   "stats": [
     {
-      "value": "5+",
-      "label": "Projects Completed",
-      "icon": "rocket"
-    },
-    {
-      "value": "10K+",
-      "label": "Lines of Code",
-      "icon": "code"
-    },
-    {
-      "value": "200+",
-      "label": "Hours of Building",
+      "value": "4+",
+      "label": "Years of Experience",
       "icon": "clock"
     },
     {
-      "value": "100%",
-      "label": "Commitment",
+      "value": "6",
+      "label": "Companies & Clients",
       "icon": "user"
+    },
+    {
+      "value": "2",
+      "label": "Full-Stack Products Built Solo",
+      "icon": "rocket"
+    },
+    {
+      "value": "3",
+      "label": "Layers: Frontend, Backend, Mobile",
+      "icon": "code"
     }
   ],
   "projects": [
-  {
-      "id": "fussy-recruitment",
-      "title": "Fussy Recruitment",
-      "description": "Fussy Recruitment is a healthcare staffing and recruitment platform operating across the UK. It connects healthcare facilities and care providers with qualified healthcare professionals, offering temporary staffing, permanent placement, and contingent workforce management.",
-      "image": "/images/projects/fussyrecruitment.png",
-      "tags": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Healthcare",
-        "Staffing Platform"
-      ],
-      "demoUrl": "https://fussyrecruitment.co.uk/",
-      "githubUrl": "https://github.com/Soulnation1"
-    },
     {
-      "id": "transglide",
-      "title": "TransGlide",
-      "description": "TransGlide is an international shipping and logistics platform specializing in UK-Nigeria freight services. It offers real-time shipment tracking, air & sea freight management, doorstep pickup and delivery, and automated customs clearance.",
-      "image": "/images/projects/transglide.png",
+      "id": "subwatch",
+      "title": "SubWatch",
+      "description": "A full-stack subscription management mobile app that I built end to end: mobile client, REST API and PostgreSQL data layer. Includes authentication, user-scoped subscriptions, dashboard summaries, preferred-currency settings with currency conversion, and Android builds via EAS.",
+      "image": "/images/projects/subwatch.png",
       "tags": [
-        "Next.js",
+        "React Native",
+        "Expo",
         "TypeScript",
-        "Tailwind CSS",
-        "Logistics",
-        "Real-Time Tracking"
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Prisma"
       ],
-      "demoUrl": "https://transglide.co.uk/",
-      "githubUrl": "https://github.com/Soulnation1"
-    },
-  {
-      "id": "koret-tags",
-      "title": "Koret Tags",
-      "description": "Koret Tags is a smart digital business card and contactless networking platform. It enables professionals and businesses to create, customize, and share dynamic digital profiles, schedule meetings, and exchange contact information via QR codes and NFC tags.",
-      "image": "/images/projects/korettags.png",
-      "tags": [
-        "Next.js",
-        "TypeScript",
-        "NFC / Digital Cards",
-        "SaaS"
-      ],
-      "demoUrl": "",
+      "demoUrl": "https://subwatch-web.onrender.com/website",
       "githubUrl": ""
-    },
-  
-
-    {
-      "id": "swing-betelic",
-      "title": "Swing",
-      "description": "Swing is a modern team workspace platform designed to keep remote and hybrid teams in sync. It combines real-time messaging, task management, and collaborative spaces in one unified interface — enabling teams to communicate, track work, and stay aligned without the noise. Built with a clean, dark-themed UI and focused on productivity.",
-      "image": "/images/projects/swing.png",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Real-time",
-        "SaaS",
-        "Team Collaboration"
-      ],
-      "demoUrl": "https://swing.betelic.com/",
-      "githubUrl": "https://github.com/Soulnation1"
     },
     {
       "id": "tailorit",
       "title": "Tailorit",
-      "description": "Tailorit is a multi-tenant, customizable tailoring business management platform. It gives tailoring workshops their own branded workspace to manage customers, measurements, orders, invoicing, and payments — from first request to final delivery.",
+      "description": "A full-stack platform for tailoring businesses to manage customers, measurements, orders and invoices. I built both the frontend and the backend, with a company-centred data model and an API-backed architecture.",
       "image": "/images/projects/tailorit.png",
       "tags": [
         "Next.js",
         "TypeScript",
-        "Multi-tenant",
-        "SaaS",
-        "Business Platform"
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Prisma"
       ],
       "demoUrl": "https://tailorit.vercel.app/",
       "githubUrl": "https://github.com/Soulnation1"
+    },
+    {
+      "id": "keyvia",
+      "title": "Keyvia",
+      "description": "An estate and property management platform for residents, landlords and facility managers. I built features for visitor access, utilities, payments and service bookings in a Next.js and React Nx monorepo, with Flutterwave payments, Sentry and PostHog.",
+      "image": "/images/projects/keyvia.png",
+      "tags": [
+        "Next.js",
+        "React",
+        "Nx",
+        "TanStack Query",
+        "Zustand",
+        "Flutterwave"
+      ],
+      "demoUrl": "https://keyviaapp.com/",
+      "githubUrl": ""
+    },
+    {
+      "id": "koret-tags",
+      "title": "Koret Tags",
+      "description": "A digital business card, contacts and email-signature platform. I built frontend features in Next.js (App Router) including data tables, analytics charts, QR code sharing, image and spreadsheet export, Flutterwave payments and React Email templates.",
+      "image": "/images/projects/korettags.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "TanStack Query",
+        "Zustand"
+      ],
+      "demoUrl": "https://korettags.com/",
+      "githubUrl": ""
+    },
+    {
+      "id": "transglide",
+      "title": "TransGlide",
+      "description": "A UK–Nigeria international shipping service offering air and sea freight, door-to-door delivery and customs clearance. I built responsive, SEO-friendly React and Next.js pages from the design files.",
+      "image": "/images/projects/transglide.png",
+      "tags": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Responsive",
+        "SEO"
+      ],
+      "demoUrl": "https://transglide.co.uk/",
+      "githubUrl": ""
+    },
+    {
+      "id": "fussy-recruitment",
+      "title": "Fussy Recruitment",
+      "description": "A UK healthcare recruitment agency website presenting recruitment, staffing and consultancy services to healthcare providers and candidates. I built it with reusable React and Next.js components and cross-browser, mobile-responsive layouts.",
+      "image": "/images/projects/fussyrecruitment.png",
+      "tags": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Responsive",
+        "SEO"
+      ],
+      "demoUrl": "https://fussyrecruitment.co.uk/",
+      "githubUrl": ""
     }
-  
   ],
   "skills": [
     {
@@ -193,39 +221,69 @@
       "items": [
         "shadcn/ui",
         "Radix UI",
-        "TanStack Query",
+        "TanStack React Query",
         "Zustand",
         "React Hook Form",
-        "Zod"
+        "Zod",
+        "Axios"
       ],
       "id": "ui-state-skills-id"
+    },
+    {
+      "category": "Mobile",
+      "items": [
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "EAS Android builds"
+      ],
+      "id": "mobile-skills-id"
     },
     {
       "category": "Backend",
       "items": [
         "Node.js",
-        "Convex",
-        "REST APIs"
+        "Express.js",
+        "REST APIs",
+        "JWT & bcrypt",
+        "Authentication & authorization"
       ],
       "id": "64519c76-22ce-41cd-bd11-a1424ebffaf5"
     },
     {
-      "category": "Testing",
+      "category": "Data",
       "items": [
-        "Jest"
+        "PostgreSQL",
+        "Prisma ORM",
+        "Data modelling",
+        "Migrations"
       ],
-      "id": "testing-skills-id"
+      "id": "data-skills-id"
     },
     {
-      "category": "Tools",
+      "category": "Integrations",
       "items": [
+        "Flutterwave",
+        "Cloudinary",
+        "Resend",
+        "Sentry",
+        "PostHog",
+        "Currency conversion"
+      ],
+      "id": "integrations-skills-id"
+    },
+    {
+      "category": "Testing & Tools",
+      "items": [
+        "Playwright",
+        "Jest",
+        "Node.js test runner",
         "Git",
         "GitHub",
-        "VS Code",
-        "Figma",
         "Nx",
+        "Biome",
         "ESLint",
-        "Biome"
+        "Postman"
       ],
       "id": "4"
     }
@@ -233,27 +291,39 @@
   "experience": [
     {
       "id": "betelic",
-      "period": "Betelic",
-      "title": "Frontend & Full-Stack Developer",
-      "description": "Engineered the frontend and contributed to full-stack features for Swing, a modern real-time team workspace platform enabling instant messaging, task management, and team collaboration."
+      "period": "Betelic Devs · Mar 2026 – Present",
+      "title": "Independent Software Developer",
+      "description": "Own end-to-end development across frontend, backend and mobile. Built SubWatch (React Native, Expo, Node.js, Express, PostgreSQL, Prisma) and Tailorit (Next.js and a TypeScript REST API) single-handedly, including authentication, validation and Android builds through EAS."
     },
     {
-      "id": "regados-dev",
-      "period": "Regados Dev",
-      "title": "Frontend & Full-Stack Developer",
-      "description": "Developed the frontend and full-stack capabilities for Tailorit, a multi-tenant business management platform for tailoring workshops featuring custom branding, order tracking, invoicing, and customer messaging."
+      "id": "keyvia",
+      "period": "Keyvia · Apr 2026 – Oct 2026",
+      "title": "Frontend Developer (Contract)",
+      "description": "Built features for visitor access, utilities, payments and service bookings in an Nx monorepo with Next.js and React. Used TanStack React Query, Zustand, React Hook Form and Zod, integrated Flutterwave, Sentry and PostHog, and tested with Playwright."
     },
     {
-      "id": "koret-tags",
-      "period": "Koret Tags",
+      "id": "korettags",
+      "period": "Korettags · Mar 2025 – Feb 2026",
+      "title": "Frontend Developer (Contract)",
+      "description": "Built Next.js (App Router) features for a digital business card and email-signature platform: data tables, analytics charts, QR code sharing, image and spreadsheet export, Flutterwave payments and React Email templates."
+    },
+    {
+      "id": "transglide",
+      "period": "Transglide · Feb 2024 – Sep 2024",
       "title": "Frontend Developer",
-      "description": "Built the frontend application for Koret Tags, a smart digital business card and contactless networking platform enabling digital profile creation, NFC sharing, and instant meeting scheduling."
+      "description": "Built responsive, accessible React and Next.js pages for a UK–Nigeria shipping service, with reusable components, cross-browser support and SEO-friendly markup and metadata."
+    },
+    {
+      "id": "fussy-recruitment",
+      "period": "Fussy Recruitment · Jan 2023 – Aug 2023",
+      "title": "Frontend Developer",
+      "description": "Built a responsive website for a UK healthcare recruitment agency from UI designs, using reusable React and Next.js components and SEO-friendly practices."
     },
     {
       "id": "picshot",
-      "period": "Picshot",
+      "period": "Picshot · Apr 2022 – Dec 2022",
       "title": "Frontend Developer",
-      "description": "Built pixel-perfect, responsive websites and web apps using HTML, CSS, JavaScript, and React/Next.js, translating UI/UX designs into high-performing, animation-rich, and SEO-friendly digital experiences."
+      "description": "Developed responsive, animation-rich websites and web apps for clients with HTML, CSS, JavaScript, React and Next.js, working with designers and brand strategists to scope and deliver."
     }
   ]
 }

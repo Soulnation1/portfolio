@@ -35,7 +35,7 @@ export default function AboutSkillsExperience({
             href="#contact"
             className="magnetic-btn mt-6 inline-flex items-center gap-2 text-sm font-semibold text-indigo-600 hover:text-indigo-700"
           >
-            More About Me
+            Learn More About Me
             <ArrowRight className="h-4 w-4" />
           </Link>
         </Reveal>

@@ -31,7 +31,7 @@ export default function Header({ profile }: { profile: Profile }) {
         <Link
           href="#home"
           onClick={onNavClick("#home")}
-          className="flex items-center gap-1 text-xl font-bold text-slate-900"
+          className="flex items-center gap-1 text-4xl font-bold text-slate-900"
         >
           {initial}
           <span className="text-indigo-600">.</span>

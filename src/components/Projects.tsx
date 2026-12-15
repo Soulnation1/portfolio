@@ -64,7 +64,7 @@ function ProjectCard({ project }: { project: Project }) {
           alt={project.title}
           fill
           className="object-cover transition duration-500 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, 25vw"
+          sizes="(max-width: 768px) 100vw, 33vw"
         />
       </div>
       <div className="p-5">
@@ -128,7 +128,7 @@ export default function Projects({ projects }: { projects: Project[] }) {
         </Link>
       </Reveal>
 
-      <StaggerReveal className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <StaggerReveal className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

@@ -10,8 +10,8 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Ogundare Ayodeji | Frontend Developer",
-  description: "Portfolio of Ogundare Ayodeji - Frontend Developer",
+  title: "Ogundare Ayodeji | Software Engineer",
+  description: "Portfolio of Ogundare Ayodeji - Software Engineer (Frontend, Backend and Mobile)",
 };
 
 export default function RootLayout({
